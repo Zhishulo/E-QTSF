@@ -125,5 +125,5 @@ eqtsf-system/
 
 ## 七、License
 
-MIT License（见 [LICENSE](LICENSE)）。M5 数据集版权归其发布方（Kaggle M5 competition）所有，
+MIT + NO CLAUDE License（MITNC-1.0，见 [LICENSE](LICENSE)）。M5 数据集版权归其发布方（Kaggle M5 competition）所有，
 本仓库仅含经适配的派生小文件，原始数据请从官方渠道获取。
